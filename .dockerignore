@@ -1,0 +1,4 @@
+*
+!platformio.ini
+!tools/
+!tools/merge_firmware.py
